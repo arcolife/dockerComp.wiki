@@ -2,14 +2,13 @@
 
 - So what is dockerComp again? how do you better achieve distributed computing?
 
-basically, I've introduced dummy data right now. But when the workloads/actual agents are added, 
-we hope to achieve better performance than VMs as theory shall indicate.
+Refer to Introduction in https://github.com/arcolife/dockerComp/blob/master/README.md
+Basically, its an energy efficient platform to perform distributed computing, by harnessing power of idle CPUs across the "online" machines in this world, distributing workloads, get processed data back and perform analysis. I've introduced dummy data for prototype right now. But when the workloads/actual agents are added, we hope to achieve better performance than VMs as theory shall indicate.
+Jiannan (https://github.com/zhangjiannan), who is helping me out with this project, says- "DockerComp is definitely related to energy saving, because large-scale volunteer computing will save a lot of energy from data centers". And I concur!
 
 - Whats to be done to enhance the prototype?
 
-I didn't have the agent that runs inside VM, any dummy workload you may put, that distriubutes data from server
-to the clients and further to N number of containers inside each client and then they use the client's CPU
-to analyse and return results.
+I didn't have the agent that runs inside VM, any dummy workload you may put, that distriubutes data from server to the clients and further to N number of containers inside each client and then they use the client's CPU to analyse and return results.
 
 - Is there anybody doing that already?
  
