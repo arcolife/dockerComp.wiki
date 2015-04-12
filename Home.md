@@ -1,6 +1,6 @@
 **FAQ**
 
-- So what is dockerComp again? how do you better achieve distributed computing?
+- So what is dockerComp again? how do you achieve better distributed computing?
 
 Refer to Introduction in https://github.com/arcolife/dockerComp/blob/master/README.md
 Basically, its an energy efficient platform to perform distributed computing, by harnessing power of idle CPUs across the "online" machines in this world, distributing workloads, get processed data back and perform analysis. I've introduced dummy data for prototype right now. But when the workloads/actual agents are added, we hope to achieve better performance than VMs as theory shall indicate.
