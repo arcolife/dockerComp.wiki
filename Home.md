@@ -28,9 +28,8 @@ and finish this as a pluggable dockerized generalized distributed computing fram
 It runs inside Linux machines (Ubuntu/Fedora) ..i.e., RPM or DEB based systems. 
 It currently doesn't run on Mac. We need to add suport for that. 
 
-I made a basic prototype that launhes certain No.# of containers and makes it easy simple users 
-by having to run just one script at the end ```install_me.sh``` . No downloading cernVMs, 
-no downloading oracle virtual boxes nothing, just one simple script..
+I made a basic prototype that launches certain number of containers and makes it easy and simple for users 
+by having to run just one script at the end ```install_me.sh```. No need to download images for VMs everytime, have centralized git-like docker-hub based image control and distribution system, push changes as stacked images and no need to download oracle virtual boxes... nothing, just one simple script.. `install_me.sh`.
 
 - Something you should know..
 
