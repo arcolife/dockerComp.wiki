@@ -1,9 +1,8 @@
-DockerComp Wiki
-===============
-- [FAQ](#faq)
-- [Tests](#tests)
-- [Workflow](#workflow)
-- [References](#references)
+- Contents
+  - [FAQ](#faq)
+  - [Tests](#tests)
+  - [Workflow](#workflow)
+  - [References](#references)
 
 ## FAQ
 
