@@ -1,4 +1,4 @@
-- Contents
+- Wiki Contents
   - [FAQ](#faq)
   - [Tests](#tests)
   - [Workflow](#workflow)
